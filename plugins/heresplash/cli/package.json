@@ -1,0 +1,14 @@
+{
+	"name": "heresplash",
+	"version": "0.1.0",
+	"description": "Preview, publish and build HereSplash animation projects from a terminal or VS Code (talks to the running desktop app); types for player scripts (pixi-heresplash)",
+	"homepage": "https://heresplash.com",
+	"license": "MIT",
+	"type": "module",
+	"bin": {
+		"heresplash": "./bin/heresplash.mjs"
+	},
+	"engines": {
+		"node": ">=18"
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"name": "heresplash",
+	"owner": { "name": "HereSplash", "url": "https://heresplash.com" },
+	"metadata": { "description": "HereSplash for AI agents: draw, animate, import, export and publish in the HereSplash animation editor" },
+	"plugins": [
+		{
+			"name": "heresplash",
+			"source": "./plugins/heresplash",
+			"description": "The HereSplash skill + MCP server: Claude Code draws and animates in the HereSplash editor open on this computer",
+			"category": "design"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"name": "heresplash",
+	"description": "Draw, animate, import, export and publish in the HereSplash animation editor open on this computer: the skill + the editor's MCP tools",
+	"author": {
+		"name": "HereSplash",
+		"url": "https://heresplash.com"
+	},
+	"homepage": "https://github.com/heresplash/agent",
+	"repository": "https://github.com/heresplash/agent",
+	"license": "MIT",
+	"keywords": [
+		"animation",
+		"2d",
+		"flash",
+		"mcp",
+		"heresplash"
+	],
+	"version": "0.1.0"
+}
