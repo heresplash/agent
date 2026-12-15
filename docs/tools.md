@@ -37,6 +37,7 @@ Draw a WHOLE picture in one call: an SVG document (paths, shapes, gradients, gro
 | Input | Type | |
 | --- | --- | --- |
 | `svg` (required) | string | the SVG document text, <svg …>…</svg> |
+| `symbol` | string | a Library symbol (name or id) to draw INSIDE, its (0, 0) = the registration point; made when missing. Default: the symbol the editor is inside, else the main timeline; "" = the main timeline |
 | `layer` | string | layer name (or id) to draw on; created at the top if missing (default: a new layer "Drawing") |
 | `frame` | number | 0-based frame (default: the current frame); a keyframe is made there |
 | `x` | number | left of the box the viewBox is fitted into (default 0) |
